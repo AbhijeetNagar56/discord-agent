@@ -117,8 +117,8 @@ bgmi-scorebot/
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/bgmi-scorebot.git
-cd bgmi-scorebot
+git clone https://github.com/TechniosysIIITDWD/discord-agent.git
+cd discord-agent/src
 python -m venv .venv
 ```
 
@@ -135,7 +135,7 @@ source .venv/bin/activate
 Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+pip install discord.py dotenv
 ```
 
 ### Google Sheets Setup
@@ -150,16 +150,6 @@ pip install -r requirements.txt
 ## Configuration
 
 Copy `.env.example` to `.env` and fill in the values:
-
-```env
-DISCORD_TOKEN=your_discord_bot_token
-ADMIN_ROLE_ID=your_admin_role_id
-VISION_API_KEY=your_vision_model_key
-GOOGLE_SHEET_ID=your_sheet_id
-GOOGLE_CREDENTIALS_PATH=credentials/service_account.json
-MAX_RECOVERY_RETRIES=3
-MATCH_THRESHOLD=85
-```
 
 **Never commit `.env` or the credentials file.**
 
