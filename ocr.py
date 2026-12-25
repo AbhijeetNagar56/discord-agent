@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-
+import torch
 import cv2
 import easyocr
 
@@ -10,11 +10,12 @@ RULES_PATH = BASE_DIR / "config" / "bgmi" / "bgmi-points.json"
 _reader = None
 
 
-def get_reader():
+def get_reader(prefer_gpu: bool = True):
     """Lazily initialize and cache the EasyOCR reader."""
     global _reader
     if _reader is None:
-        _reader = easyocr.Reader(["en"])
+        use_gpu = prefer_gpu and torch.cuda.is_available()
+        _reader = easyocr.Reader(["en"], gpu=use_gpu)
     return _reader
 
 

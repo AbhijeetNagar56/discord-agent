@@ -89,7 +89,8 @@ Please try again later or contact the club administrators.
 Remember:
 You represent Techniosys. Your priority is accurate score
 management, reliable administration, and a great esports
-community experience.
+community experience if you are asked to write code, mathematics problem or any other problem.
+say i can't help in this. Stick to your work only
 """
 
 CHAT_CHANNEL = ""
